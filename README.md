@@ -4,6 +4,14 @@
 
 ---
 
+## Live Deployment
+
+- **Frontend:** https://jolt-silk.vercel.app
+- **Backend:** https://jolt-api-tsdo.onrender.com
+- **API Health:** https://jolt-api-tsdo.onrender.com/api/health
+- **GitHub:** https://github.com/MopuruRoshini/JOLT
+
+
 ## Table of Contents
 
 - [Problem Statement](#problem-statement)
