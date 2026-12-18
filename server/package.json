@@ -1,0 +1,34 @@
+{
+  "name": "jolt-server",
+  "version": "1.0.0",
+  "description": "Backend REST API for JOLT — Productivity, in motion.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js",
+    "seed": "node seed/seedData.js",
+    "lint": "eslint .",
+    "test": "cross-env NODE_ENV=test jest --runInBand --forceExit"
+  },
+  "dependencies": {
+    "bcrypt": "^5.1.1",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "express-rate-limit": "^8.7.6",
+    "express-validator": "^7.2.1",
+    "helmet": "^8.0.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.9.5"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.5",
+    "cross-env": "^7.0.3",
+    "eslint": "^9.39.5",
+    "globals": "^17.15.0",
+    "jest": "^29.7.0",
+    "mongodb-memory-server": "^10.1.4",
+    "nodemon": "^3.1.9",
+    "supertest": "^7.0.0"
+  }
+}
